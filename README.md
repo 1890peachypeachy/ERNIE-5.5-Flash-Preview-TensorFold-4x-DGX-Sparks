@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Superseded / Archived Location:** Active TensorFold ERNIE-5.5-Flash-Preview development, benchmarks, and launcher scripts have moved into the unified canonical repository:
+> **https://github.com/1890peachypeachy/ERNIE-5.5-Flash-Preview-4x-DGX-Sparks/tree/main/tensorfold**
+> Engine source is maintained at [`1890peachypeachy/TensorFold@feat/ernie55`](https://github.com/1890peachypeachy/TensorFold/tree/feat/ernie55). This repository is preserved only for its original `549b55a` bring-up patch and early baseline logs.
+
 # ERNIE-5.5-Flash-Preview on TensorFold — 4x DGX Spark, TP4
 
 Running Baidu's **ERNIE-5.5-Flash-Preview** (280B total / 14B active; MXFP4 routed experts, block-FP8 dense, mHC, HCA +
